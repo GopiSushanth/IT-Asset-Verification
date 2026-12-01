@@ -1,0 +1,21 @@
+Asset_ID,Device_Type,Storage_Type,Wipe_Method,Wipe_Passes,Wipe_Duration,Verification_Scans,Error_Count,Log_Entries,Verification_Time,Verification_Status
+A001,Laptop,SSD,Secure Erase,3,35,3,0,20,30,Verified
+A002,Desktop,HDD,Overwrite,2,45,2,1,18,40,Verified
+A003,Laptop,SSD,Quick Erase,1,10,1,4,8,12,Failed
+A004,Desktop,HDD,Secure Erase,3,50,3,0,25,45,Verified
+A005,Server,SSD,Overwrite,3,60,4,0,30,55,Verified
+A006,Laptop,HDD,Quick Erase,1,12,1,5,7,15,Failed
+A007,Desktop,SSD,Secure Erase,3,40,3,0,22,35,Verified
+A008,Laptop,SSD,Overwrite,2,30,2,1,16,28,Verified
+A009,Server,HDD,Secure Erase,3,65,4,0,32,60,Verified
+A010,Laptop,HDD,Quick Erase,1,8,1,6,6,10,Failed
+A011,Desktop,SSD,Overwrite,2,38,2,2,15,32,Verified
+A012,Server,SSD,Secure Erase,3,70,4,0,35,65,Verified
+A013,Laptop,HDD,Quick Erase,1,11,1,5,9,13,Failed
+A014,Desktop,HDD,Secure Erase,3,48,3,0,24,43,Verified
+A015,Server,SSD,Overwrite,3,58,3,1,28,52,Verified
+A016,Laptop,SSD,Quick Erase,1,9,1,4,7,11,Failed
+A017,Desktop,SSD,Secure Erase,3,42,3,0,21,38,Verified
+A018,Server,HDD,Overwrite,2,55,3,1,26,50,Verified
+A019,Laptop,HDD,Quick Erase,1,13,1,5,8,14,Failed
+A020,Desktop,SSD,Secure Erase,3,46,3,0,23,41,Verified
